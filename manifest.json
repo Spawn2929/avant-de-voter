@@ -1,10 +1,10 @@
 {
   "format": 1,
   "source_mise_a_jour": "2026-11-24",
-  "publie_le": "2026-11-28T14:58:08+01:00",
+  "publie_le": "2026-11-30T17:41:36+01:00",
   "fichiers": {
     "app-data.json": {
-      "sha256": "ac18427eaf207a35d4d3debe82f9581d81863ca026a241ef9e376d9060e49bff",
+      "sha256": "4a4fdbfef0418c638c31201a2eaba0aa63d32ebb930cae35fc855f053afaf916",
       "taille": 984214
     },
     "changes.json": {
