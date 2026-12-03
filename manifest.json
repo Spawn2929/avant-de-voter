@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "source_mise_a_jour": "2026-11-24",
-  "publie_le": "2026-12-02T00:35:19+01:00",
+  "source_mise_a_jour": "2026-12-02",
+  "publie_le": "2026-12-03T05:43:29+01:00",
   "fichiers": {
     "app-data.json": {
-      "sha256": "d59da35a4e75735ca82d9617dcfc741ee7830496dabffd95c01dfd016a0450aa",
-      "taille": 985037
+      "sha256": "ee94e203b65916ae5b5e402a1ffb97917fff4fd32a7045248201da5d6dc6f555",
+      "taille": 997106
     },
     "changes.json": {
-      "sha256": "a7a331adbb82831f58083b8ab10e092fc4c0e539ef64df9613e12567a50f7a91",
-      "taille": 33331
+      "sha256": "8c9caf50aa6b97600b85f5576dc8fa953a8e55b415bcf81df4f5f2a3e52b6763",
+      "taille": 34248
     }
   },
   "photos": 51
