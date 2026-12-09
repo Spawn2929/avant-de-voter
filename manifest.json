@@ -1,11 +1,11 @@
 {
   "format": 1,
   "source_mise_a_jour": "2026-12-02",
-  "publie_le": "2026-12-08T17:23:31+01:00",
+  "publie_le": "2026-12-09T19:44:47+01:00",
   "fichiers": {
     "app-data.json": {
-      "sha256": "fecb0732ab111837b989af60c48533a33e8229a1f1643b5962b9aad71bfc7429",
-      "taille": 998146
+      "sha256": "52cd3c26473212a636bedad21ea3afb011c77218c4b578782880d657fab58d58",
+      "taille": 998106
     },
     "changes.json": {
       "sha256": "284ce17913079ee6399677b0996d684b708ff4705f8ef78112428417c3956578",
